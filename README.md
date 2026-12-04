@@ -165,6 +165,16 @@ ML_ALGORITHM/
 
 ---
 
+## Publication
+
+### Associated Publication
+
+**Ray, M., Dash, S. R., Mahapatra, R. K.**
+
+*Artificial Intelligence-Based Identification of Druggability of Essential Hypothetical Proteins in Plasmodium falciparum*
+
+**Experimental Parasitology (2026)** https://doi.org/10.1016/j.exppara.2026.109182
+
 ## Future Directions
 
 - Deep Learning implementation using PyTorch.
@@ -173,21 +183,3 @@ ML_ALGORITHM/
 - Multi-omics integration.
 - Graph Neural Networks for biological networks.
 - Foundation models for biomedical research.
-
----
-
-## Author
-
-**Muskan Ray**
-
-Bioinformatics | Computational Biology | Machine Learning | Data Science
-
-GitHub: https://github.com/Aashu970
-
-Portfolio: https://muskan-ray-bioinformatic-l3rohf1.gamma.site/
-
----
-
-## Disclaimer
-
-This repository was developed for educational and research purposes to explore machine learning methodologies and their applications in biological data analysis.
